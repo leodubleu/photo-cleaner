@@ -1,0 +1,15 @@
+# Généré par XcodeGen à partir de project.yml
+*.xcodeproj/
+
+# Sorties de compilation
+build/
+build-unsigned/
+ipa-tmp/
+
+# Journaux du script
+install*.log
+
+.DS_Store
+
+# Identifiant d'équipe Apple personnel (utilisé par le script, jamais publié)
+.team
